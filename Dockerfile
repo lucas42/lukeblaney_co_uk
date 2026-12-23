@@ -3,7 +3,7 @@
 # See lukeblaney_co_uk#63 and lucos_deploy_orb#186.
 FROM docker.io/lucas42/lukeblaney_cv:1.0.20@sha256:056614d795483ea50885ee3a5f7213d8ed20bf7cd559f3064f7904d527f97d51 AS cv
 
-FROM alpine AS hugo-build
+FROM alpine:3.25.1 AS hugo-build
 
 WORKDIR /hugo
 RUN apk add --repository=https://dl-cdn.alpinelinux.org/alpine/edge/community hugo
